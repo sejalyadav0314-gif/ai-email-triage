@@ -140,7 +140,7 @@ The mini project report must be submitted through the portal by 5 PM tomorrow.
 
 
 
-\[The biggest challenge was the Gemini API. I ran into repeated 503 (server overloaded) and 429 (quota limit) errors, so I learned to read each error, add retries with growing waits, handle network failures without crashing, and switch models when one was unavailable. The project taught me to write functions that fail safely, parse AI responses that aren't always clean, and manage a project with Git and GitHub.]
+The biggest challenge was the Gemini API. I ran into repeated 503 (server overloaded) and 429 (quota limit) errors, so I learned to read each error, add retries with growing waits, handle network failures without crashing, and switch models when one was unavailable. The project taught me to write functions that fail safely, parse AI responses that aren't always clean, and manage a project with Git and GitHub.
 
 
 
