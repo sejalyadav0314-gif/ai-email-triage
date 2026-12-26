@@ -1,0 +1,9 @@
+Subject: This Week in Tech - Issue 214
+
+Hello reader,
+
+Here are this week's top stories: a new release of a popular Python web framework, tips for reducing cloud costs, and a look at how small teams are using AI tools.
+
+You are receiving this newsletter because you subscribed on our website. To unsubscribe, use the link at the bottom of this email.
+
+The Tech Weekly Team
